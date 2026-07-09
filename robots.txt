@@ -1,0 +1,6 @@
+# Masala Art – robots.txt
+# TODO: Domain in sitemap.xml und hier ggf. anpassen, falls abweichend.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.masala-art.de/sitemap.xml
